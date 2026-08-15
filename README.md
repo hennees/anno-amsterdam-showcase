@@ -48,9 +48,9 @@ would keep the content alive afterwards.
 ## My part
 
 I worked on the frontend, natively on both platforms: **Kotlin** for Android,
-**Swift** for iOS. Map browsing,
-location-anchored content, the detail pages and the augmented view that places
-historic material against the present-day street.
+**Swift** for iOS. Map browsing, location-anchored content, the detail pages
+and the augmented view that places historic material against the present-day
+street.
 
 Working to an external client's requirements was the useful part. Scope arrived
 from Lyn and Pieter as intent rather than specification, and turning "we want
