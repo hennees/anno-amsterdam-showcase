@@ -7,6 +7,9 @@ Commissioned client project at Hogeschool Inholland, Haarlem, 2023 to 2024.
 the project continues under other maintainers, so the code is not mine to
 publish.
 
+Commissioned by **Lyn Erisman** and **Pieter Both**, who held the brief and
+acted as the client throughout.
+
 <p align="center">
   <img src="docs/screenshots/01.png" width="220">
   <img src="docs/screenshots/02.png" width="220">
@@ -17,8 +20,9 @@ publish.
 ## The brief
 
 Amsterdam has a great deal of historic building fabric that no guidebook
-covers. The client wanted an app that surfaces it where a visitor is actually
-standing, rather than requiring them to know what to look for in advance.
+covers. Lyn Erisman and Pieter Both wanted an app that surfaces it where a
+visitor is actually standing, rather than requiring them to know what to look
+for in advance.
 
 ## My part
 
@@ -28,9 +32,9 @@ an augmented view for placing historic material against the present-day
 street.
 
 Working to an external client's requirements was the useful part. Scope
-arrived as intent rather than specification, and turning "we want people to
-notice buildings they walk past" into screens, states and edge cases was most
-of the job.
+arrived from Lyn and Pieter as intent rather than specification, and turning
+"we want people to notice buildings they walk past" into screens, states and
+edge cases was most of the job.
 
 ## Stack
 
@@ -50,5 +54,6 @@ design more than any meeting did.
 
 ## Context
 
-Team project during my exchange semester in Mobile Development. Delivered to
-the client; further development was handed on.
+Team project during my exchange semester in Mobile Development at Hogeschool
+Inholland. Delivered to Lyn Erisman and Pieter Both, who took the project on
+from there.
