@@ -1,12 +1,12 @@
 # Anno Amsterdam
 
-An AR tourism app that opens up Amsterdam's historic architecture. Hold up your
-phone, let the camera recognise a building, and its construction year, name and
-history appear over the street in front of you.
+An AR tourism app for Amsterdam's historic architecture. Hold up your phone,
+let the camera recognise a building, and its year, name and history appear over
+the street in front of you.
 
-Built for the city's **750th anniversary**, commissioned by heritage advocates
-**Lyn Erisman** and **Pieter Both**. Team project during my exchange semester
-in Mobile Development at Hogeschool Inholland, Haarlem, 2023 to 2024.
+Commissioned by heritage advocates **Lyn Erisman** and **Pieter Both** for the
+city's 750th anniversary. Team project during my exchange semester in Mobile
+Development at Hogeschool Inholland, Haarlem, 2023 to 2024.
 
 **Description only, no source.** The work was done for an external client and
 the project continues under other maintainers, so the code is not mine to
@@ -19,66 +19,49 @@ publish.
   <img src="docs/screenshots/04.png" width="220">
 </p>
 
-## The brief
+## What I worked on
 
-Amsterdam is lined with centuries-old buildings, each holding a story, and
-almost all of those stories stay hidden in plain sight. No guidebook covers the
-ordinary house you happen to be standing in front of.
+The frontend, natively on both platforms: **Kotlin** for Android, **Swift** for
+iOS. Two codebases, one design.
 
-Lyn and Pieter wanted an app that surfaces that history where a visitor
-actually is, rather than requiring them to know what to look for in advance.
-The audience was deliberately mixed: locals, tourists, and the moderators who
-would keep the content alive afterwards.
+**Map-first browsing.** The map is the home screen, not a feature buried in a
+tab. Filtering by century, a list of what is near you, and detail pages holding
+photographs, timelines and routes.
 
-## What it does
+**The AR view.** Point the camera at a facade, get the building's year and
+history laid over it. This is the part that sells the app in ten seconds and
+the part that took longest to make dependable.
 
-- **AR scanner** that recognises a building through the camera and overlays its
-  year, name and historical notes, with a link into the full entry
-- **Map-first browsing**, filterable by century, with a list of what is nearby
-- **Detail pages** carrying images, timelines, routes and audio guides
-- **Photo metadata** including source, copyright and date, because heritage
-  images come with provenance attached
-- **Dutch and English**, built to take more languages
-- **Sign-in** via Apple, Google or a classic account
-- **A moderation backend** for roughly 50 moderators and 10 administrators:
-  stepwise building import, role management, usage statistics, and flags for
-  entries that need verification
-- **Community submissions**, reviewed by certified users before they go live
+**Provenance in the interface.** Heritage photographs arrive with a source, a
+copyright holder and a date attached, and all three had to stay visible. That
+constraint shaped the gallery more than any aesthetic decision did.
 
-## My part
+## What I took away
 
-I worked on the frontend, natively on both platforms: **Kotlin** for Android,
-**Swift** for iOS. Map browsing, location-anchored content, the detail pages
-and the augmented view that places historic material against the present-day
-street.
+**Scope arrives as intent, not specification.** Lyn and Pieter did not hand us
+a feature list. They said they wanted people to notice the buildings they walk
+past every day. Turning that into screens, states and edge cases was most of
+the work, and it is the part I got better at.
 
-Working to an external client's requirements was the useful part. Scope arrived
-from Lyn and Pieter as intent rather than specification, and turning "we want
-people to notice buildings they walk past" into screens, states and edge cases
-was most of the job. The Figma designs carried that translation from sketch to
-screen.
+**Two native codebases cost more than they look.** Every feature was designed
+once and built twice, and the two builds drifted in small ways that only
+surfaced in review. It is a large part of why I reach for Flutter when one team
+maintains both platforms.
+
+**AR and location fail in the field, not in the simulator.** Dense-city GPS
+drift, changing light on a facade, permission states that flip while the app is
+open. None of that shows up at a desk. Walking the streets with a build changed
+the design more than any meeting did.
+
+**Someone has to own the content afterwards.** The app is only as true as the
+data behind it, and heritage data goes stale. The moderation side was not an
+afterthought, it decided whether the thing still works in three years.
 
 This is also the project that pushed me towards UI/UX in the first place.
 
 ## Stack
 
 Kotlin, Swift, native map integration on both platforms, AR components, Figma.
-
-## What I took away
-
-**Two native codebases cost more than they look.** Every feature was designed
-once and built twice, and the two builds drifted in small ways that only
-surfaced in review. It is a large part of why I reach for Flutter when a single
-team maintains both platforms.
-
-**Location and AR features fail in the field, not in the simulator.** Indoor
-accuracy, dense-city GPS drift, changing light on a facade, and permission
-states that change while the app runs are all invisible on a desk. Testing on
-the actual streets changed the design more than any meeting did.
-
-**Content needs an owner after launch.** The moderation backend was not a
-side feature, it was the thing that decides whether the app still holds true
-information in three years.
 
 ## Credits
 
