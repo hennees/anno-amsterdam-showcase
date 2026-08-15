@@ -5,11 +5,8 @@ phone, let the camera recognise a building, and its construction year, name and
 history appear over the street in front of you.
 
 Built for the city's **750th anniversary**, commissioned by heritage advocates
-**Lyn Erisman** and **Pieter Both**. A [Styrialabs](https://styrialabs.com)
-project with **[Fabian Greimel](https://styrialabs.com)**, during my exchange
-semester in Mobile Development at Hogeschool Inholland, Haarlem.
-
-**[Full project write-up by Fabian →](https://styrialabs.com/2025/04/15/anno-amsterdam-augmented-reality-meets-cultural-heritage/)**
+**Lyn Erisman** and **Pieter Both**. Team project during my exchange semester
+in Mobile Development at Hogeschool Inholland, Haarlem, 2023 to 2024.
 
 **Description only, no source.** The work was done for an external client and
 the project continues under other maintainers, so the code is not mine to
@@ -50,8 +47,8 @@ would keep the content alive afterwards.
 
 ## My part
 
-I built the frontend together with **Fabian Greimel**, natively on both
-platforms: **Kotlin** for Android, **Swift** for iOS. Map browsing,
+I worked on the frontend, natively on both platforms: **Kotlin** for Android,
+**Swift** for iOS. Map browsing,
 location-anchored content, the detail pages and the augmented view that places
 historic material against the present-day street.
 
@@ -85,7 +82,5 @@ information in three years.
 
 ## Credits
 
-Client: Lyn Erisman and Pieter Both ·
-Project and write-up: [Fabian Greimel, Styrialabs](https://styrialabs.com) ·
-Frontend: Fabian Greimel and Patrick Hennes ·
-Academic context: Hogeschool Inholland, Haarlem
+Commissioned by Lyn Erisman and Pieter Both. Built as a team project at
+Hogeschool Inholland, Haarlem.
